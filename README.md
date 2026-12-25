@@ -1,6 +1,6 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 07:23 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 07:33 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
@@ -49,6 +49,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | not stated | Bithumb | CYBER, INIT | spot | [Termination of Trading Support for CYBER, INIT](https://feed.bithumb.com/notice/1656396) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261224-a0b324e454) |
 | not stated | KuCoin | named in the notice | margin | [KuCoin Will Delist Certain Margin Trading Services](https://www.kucoin.com/announcement/kucoin-margin-notice-261223?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261223-7dbdeb7dc5) |
 | not stated | Crypto.com | CTC | not stated | [CTC Have Been Delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2bc64059d1b25503eb4ee6) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261223-089f47ec5b) |
+| not stated | Bybit EU | PNUT | not stated | [Notice of Delisting: $PNUT](https://announcements.bybit.com/en-EU/article/notice-of-delisting-pnut--art25b2e291f1e9/) | [details](https://cryptomarkets.cc/listings/a/bybit-eu-20261222-b178be700a) |
 | Dec 23, 2026, 08:00 UTC | BingX | POLYMARKET | futures | [BingX Delists POLYMARKETUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18869760328975) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-6ccf3e82e9) |
 | Dec 24, 2026, 09:00 UTC | MEXC | HEI | futures | [Delisting of HEIUSDT Perpetual Futures Pair \[Dec 24, 2026, 09:00 (UTC)\]](https://www.mexc.com/announcements/article/delisting-of-heiusdt-perpetual-futures-pair-dec-24-2026-09-17827791540487) | [details](https://cryptomarkets.cc/listings/a/mexc-20261222-004b44417e) |
 | Dec 24, 2026, 09:00 UTC | MEXC | MOVR, HEI | futures | [Delisting of MOVRUSDT and HEIUSDT USDT-M Perpetual Futures Pairs \[Dec 24, 2026, 09:00 (UTC)\]](https://www.mexc.com/announcements/article/delisting-of-movrusdt-and-heiusdt-usdt-m-perpetual-futures-pairs-dec-24-2026-09-17827791540485) | [details](https://cryptomarkets.cc/listings/a/mexc-20261222-c100cce832) |
@@ -85,7 +86,6 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 24, 2026 | WazirX | named in the notice | futures | [WazirX Futures Will Delist Certain Pairs on 24th December, 2026](https://support.wazirx.com/hc/en-us/articles/11670359685658) | [details](https://cryptomarkets.cc/listings/a/wazirx-20261218-87440dd4f5) |
 | not stated | Crypto.com | DRIFT | not stated | [DRIFT Have Been Delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b255c6859d1b25503eb4b2e) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261218-c589b20e40) |
 | not stated | Crypto.com | WBTC | not stated | [WBTC Have Been Delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b24ffab59d1b25503eb4b05) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261218-db9b10cc5e) |
-| not stated | Crypto.com | named in the notice | spot | [Selected Spot Pairs delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b24cfc559d1b25503eb4a02) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261218-873077214c) |
 
 ## Data
 
