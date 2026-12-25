@@ -1,6 +1,6 @@
 # Crypto delistings in January 2027
 
-As of Dec 25, 2026, 07:35 UTC, 7 exchanges have announced removals of 53 coins that take effect in January 2027, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
+As of Dec 25, 2026, 13:16 UTC, 8 exchanges have announced removals of 57 coins that take effect in January 2027, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -12,7 +12,13 @@ As of Dec 25, 2026, 07:35 UTC, 7 exchanges have announced removals of 53 coins t
 | Jan 6, 2027, 15:00 UTC | Kraken | PTB, KOR, VFY, ST, WFB, HONEY, ZEX, ALPHA, PERP, RUJI, SWEAT, NODE, RVV, WARD | not stated | [Notice of scheduled asset delistings - December 2026](https://support.kraken.com/articles/asset-delistings-december-2026) | [details](https://cryptomarkets.cc/listings/a/kraken-20261218-1a1dc15f3a) |
 | Jan 7, 2027, 19:00 UTC | Coinbase | 00, AERGO, INV, GFI, VOXEL | spot | [Upcoming Trading Suspension: 00-USD, AERGO-USD, INV-USD, GFI-USD and VOXEL-USD](https://status.exchange.coinbase.com/incidents/23tjkg002cd8) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261208-cc4a285797) |
 | Jan 11, 2027, 06:00 UTC | Upbit | WAVES | spot | [Termination of Market Support for WAVES (1/11 15:00 KST)](https://upbit.com/service_center/notice?id=6887) | [details](https://cryptomarkets.cc/listings/a/upbit-20261211-0ef17b70c9) |
+| Jan 11, 2027, 06:00 UTC | Bithumb | WAVES, MAPO | spot | [Termination of Trading Support for WAVES, MAPO](https://feed.bithumb.com/notice/1656127) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261211-d67dfaba2f) |
 | Jan 11, 2027, 19:00 UTC | Coinbase | MOG | spot | [Upcoming Trading Suspension: MOG-USD](https://status.exchange.coinbase.com/incidents/51q931yxhbp2) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261211-411915fd48) |
+| Jan 18, 2027, 06:00 UTC | Upbit | AHT | not stated | [Delisting Notice (AHT)](https://upbit.com/service_center/notice?id=6915) | [details](https://cryptomarkets.cc/listings/a/upbit-20261218-bc4704d8aa) |
+| Jan 18, 2027, 06:00 UTC | Upbit | CVC | not stated | [Delisting Notice (CVC)](https://upbit.com/service_center/notice?id=6914) | [details](https://cryptomarkets.cc/listings/a/upbit-20261218-1a8b179aa4) |
+| Jan 18, 2027, 06:00 UTC | Bithumb | AHT, CVC | spot | [Termination of Trading Support for AHT, CVC](https://feed.bithumb.com/notice/1656271) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261218-10960f5d14) |
+| Jan 18, 2027, 06:00 UTC | Upbit | REI | not stated | [Delisting Notice (REI)](https://upbit.com/service_center/notice?id=6911) | [details](https://cryptomarkets.cc/listings/a/upbit-20261217-fb934ff2ee) |
+| Jan 18, 2027, 06:00 UTC | Bithumb | REI | spot | [Termination of Trading Support for REI](https://feed.bithumb.com/notice/1656267) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261217-23008bfade) |
 | Jan 22, 2027, 19:00 UTC | Coinbase | PNUT, DOLO, A8, HIGH, BLUR | spot | [Upcoming Trading Suspension: PNUT-USD, DOLO-USD, A8-USD, HIGH-USD and BLUR-USD](https://status.exchange.coinbase.com/incidents/wmj3fhnqrt9z) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261223-67a8c0cf0f) |
 | Jan 25, 2027, 06:00 UTC | Upbit | INIT | spot | [Termination of Market Support for INIT (1/25 15:00 KST)](https://upbit.com/service_center/notice?id=6936) | [details](https://cryptomarkets.cc/listings/a/upbit-20261224-5cbf1f6fe1) |
 
