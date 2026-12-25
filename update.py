@@ -89,8 +89,9 @@ def readme(rows: list, now: str, months: list) -> str:
     recent = [r for r in rows if r not in ahead][:40]
     soon = "; ".join(f"{', '.join(r['assets'].split()) or 'see the notice'} ({r['exchange']}, {day(r['trading_ends_utc'][:10])})" for r in [x for x in ahead if x['assets'] and x['market'] in ('spot', '')][:6])
     return "\n".join([
-        "# Crypto delistings calendar", "",
+        "# Crypto delistings calendar: a free delisting tracker", "",
         f"Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated {day(now)}.", "",
+        f"**Do you hold one of these coins?** Free tool, no account: [check your coins]({SITE}/check) and see at once which exchanges are delisting them and when. Or get [free alerts]({SITE}/alerts) by e-mail or in the browser.", "",
         *([f"**Next to leave an exchange:** {soon}.", ""] if soon else []),
         "**By month:** " + " · ".join(f"[{month_name(m)}]({slug(m)}.md)" for m in months), "",
         "## Delistings still to come", "", *(table(ahead) if ahead else ["None announced with a date."]), "",
@@ -101,8 +102,8 @@ def readme(rows: list, now: str, months: list) -> str:
         "- A removed futures or margin market does not mean the coin leaves the exchange.",
         "- `update.py` rebuilds everything from the free [CryptoMarkets API](https://cryptomarkets.cc/developers) (no key needed).", "",
         "## The same, live", "",
-        f"- [Check your coins]({SITE}/check): is any exchange removing a coin you hold",
-        f"- [Free alerts]({SITE}/alerts) by e-mail or in the browser, no account needed",
+        f"- [Delistings by month and exchange]({SITE}/delistings), with prices around each notice, in nine languages",
+        "- [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts): the same notices in your own Telegram, Discord or Slack, free and open source",
         f"- [Calendar]({SITE}/listings/calendar) with an .ics feed; for AI assistants an [MCP server](https://github.com/cryptomarkets-cc/cryptomarkets-mcp)", "",
         f"{CREDIT}. The data is free to use with that visible link; the code is MIT. Not financial advice.", ""])
 
