@@ -1,6 +1,6 @@
 # Crypto delistings in November 2026
 
-As of Dec 25, 2026, 05:38 UTC, 2 exchanges have announced removals of 2 coins that take effect in November 2026, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets.
+As of Dec 25, 2026, 05:39 UTC, 2 exchanges have announced removals of 2 coins that take effect in November 2026, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets.
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|

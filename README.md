@@ -1,6 +1,6 @@
 # Crypto delistings calendar
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 05:38 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 05:39 UTC.
 
 **Next to leave an exchange:** L3 (Bitunix, Dec 25, 2026); LYN, RIO, TRUTH, CLO (BingX, Dec 25, 2026); DAG (XT.COM, Dec 28, 2026); HFT (Bitvavo, Dec 28, 2026); AGI, PNT (Bitvavo, Dec 28, 2026); SIMONSCAT (XT.COM, Dec 29, 2026).
 
