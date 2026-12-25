@@ -72,13 +72,13 @@ def slug(m: str) -> str:
     return datetime.strptime(m, "%Y-%m").strftime("%B-%Y").lower()
 
 
-def month_page(m: str, rows: list, now: str) -> str:
+def month_page(m: str, rows: list, now: str, first: str) -> str:
     mine = sorted(rows, key=lambda r: r["trading_ends_utc"])
     n = len({a for r in mine for a in r["assets"].split() if not a.startswith("+")})
     x = len({r["exchange"] for r in mine})
     return "\n".join([
         f"# Crypto delistings in {month_name(m)}", "",
-        f"As of {day(now)}, {x} exchange{'s' if x != 1 else ''} {'have' if x != 1 else 'has'} announced removals of {n} coin{'s' if n != 1 else ''} that take effect in {month_name(m)}, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets.", "",
+        f"As of {day(now)}, {x} exchange{'s' if x != 1 else ''} {'have' if x != 1 else 'has'} announced removals of {n} coin{'s' if n != 1 else ''} that take effect in {month_name(m)}, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since {day(first)}.", "",
         *table(mine), "",
         f"Live version with prices, in nine languages: {SITE}/delistings/{slug(m)}", "",
         f"[All months](README.md) · [CSV](data/delistings.csv) · {CREDIT}", ""])
@@ -104,6 +104,7 @@ def readme(rows: list, now: str, months: list) -> str:
         "## The same, live", "",
         f"- [Delistings by month and exchange]({SITE}/delistings), with prices around each notice, in nine languages",
         "- [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts): the same notices in your own Telegram, Discord or Slack, free and open source",
+        "- [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now",
         f"- [Calendar]({SITE}/listings/calendar) with an .ics feed; for AI assistants an [MCP server](https://github.com/cryptomarkets-cc/cryptomarkets-mcp)", "",
         f"{CREDIT}. The data is free to use with that visible link; the code is MIT. Not financial advice.", ""])
 
@@ -123,9 +124,14 @@ def main() -> None:
     for r in crypto(rows):
         if r["trading_ends_utc"] and r["assets"]:
             by[r["trading_ends_utc"][:7]].append(r)
-    months = sorted(by, reverse=True)
+    # The notices start on `first`: earlier months would be incomplete, and each page says from when they are read.
+    first = min(r["published_utc"] for r in rows)[:10]
+    months = [m for m in sorted(by, reverse=True) if f"{m}-01" >= first]
     for m in months:
-        (HERE / f"{slug(m)}.md").write_text(month_page(m, by[m], now), encoding="utf-8")
+        (HERE / f"{slug(m)}.md").write_text(month_page(m, by[m], now, first), encoding="utf-8")
+    for f in HERE.glob("*-20[0-9][0-9].md"):  # a month page the data no longer makes
+        if f.stem not in {slug(m) for m in months}:
+            f.unlink()
     (HERE / "README.md").write_text(readme(crypto(rows), now, months), encoding="utf-8")
     print(len(rows), "notices,", len(months), "months")
 

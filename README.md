@@ -6,7 +6,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 
 **Next to leave an exchange:** L3 (Bitunix, Dec 25, 2026); DAG (XT.COM, Dec 28, 2026); HFT (Bitvavo, Dec 28, 2026); AGI, PNT (Bitvavo, Dec 28, 2026); SIMONSCAT (XT.COM, Dec 29, 2026); ZENT, DEGEN, SCR (OKX, Jan 4, 2027).
 
-**By month:** [January 2027](january-2027.md) · [December 2026](december-2026.md) · [November 2026](november-2026.md)
+**By month:** [January 2027](january-2027.md) · [December 2026](december-2026.md)
 
 ## Delistings still to come
 
@@ -99,6 +99,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 
 - [Delistings by month and exchange](https://cryptomarkets.cc/delistings), with prices around each notice, in nine languages
 - [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts): the same notices in your own Telegram, Discord or Slack, free and open source
+- [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now
 - [Calendar](https://cryptomarkets.cc/listings/calendar) with an .ics feed; for AI assistants an [MCP server](https://github.com/cryptomarkets-cc/cryptomarkets-mcp)
 
 Data: [CryptoMarkets](https://cryptomarkets.cc). The data is free to use with that visible link; the code is MIT. Not financial advice.
