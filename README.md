@@ -1,6 +1,6 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 07:33 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 07:35 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
