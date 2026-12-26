@@ -1,6 +1,6 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 26, 2026, 19:04 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 26, 2026, 22:34 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
@@ -102,7 +102,11 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 
 - [Delistings by month and exchange](https://cryptomarkets.cc/delistings), with prices around each notice, in nine languages
 - [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts): the same notices in your own Telegram, Discord or Slack, free and open source
+- [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins whose deposits or withdrawals are closed right now
+- [Until when a delisted coin can be withdrawn](https://cryptomarkets.cc/delistings/withdrawals), exchange by exchange
 - [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now
+- [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token
+- [binance-launchpool-history](https://github.com/cryptomarkets-cc/binance-launchpool-history): every Launchpool project and its token's price since
 - [Calendar](https://cryptomarkets.cc/listings/calendar) with an .ics feed; for AI assistants an [MCP server](https://github.com/cryptomarkets-cc/cryptomarkets-mcp)
 
 Data: [CryptoMarkets](https://cryptomarkets.cc). The data is free to use with that visible link; the code is MIT. Not financial advice.

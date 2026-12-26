@@ -104,7 +104,11 @@ def readme(rows: list, now: str, months: list) -> str:
         "## The same, live", "",
         f"- [Delistings by month and exchange]({SITE}/delistings), with prices around each notice, in nine languages",
         "- [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts): the same notices in your own Telegram, Discord or Slack, free and open source",
+        "- [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins whose deposits or withdrawals are closed right now",
+        f"- [Until when a delisted coin can be withdrawn]({SITE}/delistings/withdrawals), exchange by exchange",
         "- [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now",
+        "- [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token",
+        "- [binance-launchpool-history](https://github.com/cryptomarkets-cc/binance-launchpool-history): every Launchpool project and its token's price since",
         f"- [Calendar]({SITE}/listings/calendar) with an .ics feed; for AI assistants an [MCP server](https://github.com/cryptomarkets-cc/cryptomarkets-mcp)", "",
         f"{CREDIT}. The data is free to use with that visible link; the code is MIT. Not financial advice.", ""])
 
