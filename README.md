@@ -1,6 +1,6 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 27, 2026, 09:23 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 27, 2026, 13:14 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
@@ -26,6 +26,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 31, 2026 | Bybit | named in the notice | spot | [Bybit to Delist 2 Trading Pair(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-trading-pair-s-on-dec-31-2026--artdd1d1c188a61/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-32d5956754) |
 | Dec 31, 2026 | Bybit | SC, PRIME | not stated | [Bybit to Delist 2 Token(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-token-s-on-dec-31-2026--art127f381e87c4/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-9d76ee4f6b) |
 | Dec 31, 2026, 03:00 UTC | Bitget | ALICE, TLM, GPS, MOVE, TUT, AUCTION, ZBT, POWER, BSB | margin | [Bitget Spot Margin Announcement on Suspension of ALICE/USDT, TLM/USDT, GPS/USDT, MOVE/USDT, TUT/USDT, AUCTION/USDT, ZBT/USDT, POWER/USDT, BSB/USDT Margin…](https://www.bitget.com/support/articles/12560603904274) | [details](https://cryptomarkets.cc/listings/a/bitget-20261225-e802a35d43) |
+| Jan 4, 2027, 06:00 UTC | Bithumb | PYR | spot | [Termination of Trading Support for PYR](https://feed.bithumb.com/notice/1656038) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261204-7c1ee2ff4e) |
 | Jan 4, 2027, 08:00 UTC | OKX | ZENT, DEGEN, SCR | spot | [OKX to delist ZENT, DEGEN and SCR spot trading pairs](https://my.okx.com/en-eu/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs) | [details](https://cryptomarkets.cc/listings/a/okx-20261224-7c20b3f24e) |
 | Jan 4, 2027, 19:00 UTC | Coinbase | AXIS, AST, SHDW, HONEY, NOICE | spot | [Upcoming Trading Suspension: AXIS-USD, AST-USD, SHDW-USD, HONEY-USD and NOICE-USD](https://status.exchange.coinbase.com/incidents/kqbt0tt600z5) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261203-a47d2d39e2) |
 | Jan 5, 2027 | Bitunix | AGI, APU, LAVA | not stated | [Bitunix to Delist AGI, APU, LAVA From the Platform (2027-01-05)](https://support.bitunix.com/hc/en-us/articles/65735380460057) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261224-a51e8c9f2a) |
@@ -43,14 +44,15 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Jan 18, 2027, 06:00 UTC | Bithumb | REI | spot | [Termination of Trading Support for REI](https://feed.bithumb.com/notice/1656267) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261217-23008bfade) |
 | Jan 22, 2027, 19:00 UTC | Coinbase | PNUT, DOLO, A8, HIGH, BLUR | spot | [Upcoming Trading Suspension: PNUT-USD, DOLO-USD, A8-USD, HIGH-USD and BLUR-USD](https://status.exchange.coinbase.com/incidents/wmj3fhnqrt9z) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261223-67a8c0cf0f) |
 | Jan 25, 2027, 06:00 UTC | Upbit | INIT | spot | [Termination of Market Support for INIT (1/25 15:00 KST)](https://upbit.com/service_center/notice?id=6936) | [details](https://cryptomarkets.cc/listings/a/upbit-20261224-5cbf1f6fe1) |
+| Jan 25, 2027, 06:00 UTC | Bithumb | INIT | spot | [Termination of Trading Support for INIT](https://feed.bithumb.com/notice/1656396) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261224-a0b324e454) |
 
 ## Announced lately
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| not stated | Bitrue | named in the notice | futures | [Bitrue Futures to Delist USDT-Based Perpetual Pairs](https://support.bitrue.com/hc/en-001/articles/65831617118361) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261227-64392e3cc4) |
 | not stated | Crypto.com | named in the notice | spot | [Selected Spot Pairs delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2f5aa449fba77f2ab98500) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261226-1bca045bd5) |
 | Dec 25, 2026 | XT.COM | LUNA, CNPY, UP | futures | [XT.COM Announcement on the Delisting of LUNAUSDT, CNPYUSDT, and UPUSDT USDT-M Perpetual Futures (2026-12-25)](https://xtsupport.zendesk.com/hc/en-us/articles/65750798795417) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-54f20bff10) |
-| not stated | Bithumb | INIT | spot | [Termination of Trading Support for INIT](https://feed.bithumb.com/notice/1656396) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261224-a0b324e454) |
 | Dec 25, 2026 | Bitunix | CORE, ZBCN | futures | [Bitunix to Delist COREUSDT, ZBCNUSDT Perpetual Futures Trading Pair (2026-12-25)](https://support.bitunix.com/hc/en-us/articles/65731963788697) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261224-3af5fa5fa1) |
 | not stated | Bitrue | EVR | spot | [Bitrue Will Delist Evernode (EVR)](https://support.bitrue.com/hc/en-001/articles/65731809583385) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261224-e18df95237) |
 | not stated | KuCoin | named in the notice | margin | [KuCoin Will Delist Certain Margin Trading Services](https://www.kucoin.com/announcement/kucoin-margin-notice-261223?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261223-7dbdeb7dc5) |
