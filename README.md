@@ -1,10 +1,10 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 27, 2026, 07:24 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 27, 2026, 09:23 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
-**Next to leave an exchange:** DAG (XT.COM, Dec 28, 2026); HFT (Bitvavo, Dec 28, 2026); AGI, PNT (Bitvavo, Dec 28, 2026); SIMONSCAT (XT.COM, Dec 29, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); ZENT, DEGEN, SCR (OKX, Jan 4, 2027).
+**Next to leave an exchange:** DAG (XT.COM, Dec 28, 2026); HFT (Bitvavo, Dec 28, 2026); AGI, PNT (Bitvavo, Dec 28, 2026); SIMONSCAT (XT.COM, Dec 29, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026).
 
 **By month:** [January 2027](january-2027.md) · [December 2026](december-2026.md)
 
@@ -24,7 +24,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 30, 2026, 03:00 UTC | Bitget | US, BILL, SPACE, MAGMA, EVAA, B2, SKR, PRL, AEON | margin | [Bitget Spot Margin Announcement on Suspension of US/USDT, BILL/USDT, SPACE/USDT, MAGMA/USDT, EVAA/USDT, B2/USDT, SKR/USDT, PRL/USDT, AEON/USDT Margin Trading…](https://www.bitget.com/support/articles/12560603903955) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-022b2cb328) |
 | Dec 31, 2026 | Bitget | AIAV, A8, 10SET | spot | [Notice of Delisting 3 Spot Trading Pairs on December 31, 2026](https://www.bitget.com/support/articles/12560603904270) | [details](https://cryptomarkets.cc/listings/a/bitget-20261225-ebe59be24d) |
 | Dec 31, 2026 | Bybit | named in the notice | spot | [Bybit to Delist 2 Trading Pair(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-trading-pair-s-on-dec-31-2026--artdd1d1c188a61/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-32d5956754) |
-| Dec 31, 2026 | Bybit | named in the notice | not stated | [Bybit to Delist 2 Token(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-token-s-on-dec-31-2026--art127f381e87c4/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-9d76ee4f6b) |
+| Dec 31, 2026 | Bybit | SC, PRIME | not stated | [Bybit to Delist 2 Token(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-token-s-on-dec-31-2026--art127f381e87c4/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-9d76ee4f6b) |
 | Dec 31, 2026, 03:00 UTC | Bitget | ALICE, TLM, GPS, MOVE, TUT, AUCTION, ZBT, POWER, BSB | margin | [Bitget Spot Margin Announcement on Suspension of ALICE/USDT, TLM/USDT, GPS/USDT, MOVE/USDT, TUT/USDT, AUCTION/USDT, ZBT/USDT, POWER/USDT, BSB/USDT Margin…](https://www.bitget.com/support/articles/12560603904274) | [details](https://cryptomarkets.cc/listings/a/bitget-20261225-e802a35d43) |
 | Jan 4, 2027, 08:00 UTC | OKX | ZENT, DEGEN, SCR | spot | [OKX to delist ZENT, DEGEN and SCR spot trading pairs](https://my.okx.com/en-eu/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs) | [details](https://cryptomarkets.cc/listings/a/okx-20261224-7c20b3f24e) |
 | Jan 4, 2027, 19:00 UTC | Coinbase | AXIS, AST, SHDW, HONEY, NOICE | spot | [Upcoming Trading Suspension: AXIS-USD, AST-USD, SHDW-USD, HONEY-USD and NOICE-USD](https://status.exchange.coinbase.com/incidents/kqbt0tt600z5) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261203-a47d2d39e2) |
@@ -104,6 +104,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 - [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins whose deposits or withdrawals are closed right now
 - [Until when a delisted coin can be withdrawn](https://cryptomarkets.cc/delistings/withdrawals), exchange by exchange
 - [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now
+- [crypto-alert-prompts](https://github.com/cryptomarkets-cc/crypto-alert-prompts): prompts that make ChatGPT, Claude or Gemini check the delistings of your coins every morning
 - [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token
 - [binance-launchpool-history](https://github.com/cryptomarkets-cc/binance-launchpool-history): every Launchpool project and its token's price since
 - [Calendar](https://cryptomarkets.cc/listings/calendar) with an .ics feed; for AI assistants an [MCP server](https://github.com/cryptomarkets-cc/cryptomarkets-mcp)
