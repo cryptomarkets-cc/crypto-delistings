@@ -1,6 +1,6 @@
 # Crypto delistings in January 2027
 
-As of Dec 27, 2026, 13:14 UTC, 8 exchanges have announced removals of 58 coins that take effect in January 2027, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
+As of Dec 27, 2026, 19:05 UTC, 8 exchanges have announced removals of 58 coins that take effect in January 2027, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
