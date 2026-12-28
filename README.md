@@ -1,10 +1,10 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 28, 2026, 01:36 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 28, 2026, 07:51 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
-**Next to leave an exchange:** DAG (XT.COM, Dec 28, 2026); HFT (Bitvavo, Dec 28, 2026); AGI, PNT (Bitvavo, Dec 28, 2026); SIMONSCAT (XT.COM, Dec 29, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026).
+**Next to leave an exchange:** DAG (XT.COM, Dec 28, 2026); ITALIANROT (CEX.IO, Dec 28, 2026); HFT (Bitvavo, Dec 28, 2026); AGI, PNT (Bitvavo, Dec 28, 2026); SIMONSCAT (XT.COM, Dec 29, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026).
 
 **By month:** [January 2027](january-2027.md) · [December 2026](december-2026.md)
 
@@ -15,6 +15,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 28, 2026 | Bitunix | named in the notice | not stated | [Bitunix to Cease Support for USDT, ETH, SCR on Scroll Network (2026-12-28)](https://support.bitunix.com/hc/en-us/articles/65776265528473) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261225-f383afbf16) |
 | Dec 28, 2026 | Crypto.com | INIT | futures | [Delisting of INITUSD-PERP Perpetual Contract](https://crypto.com/exchange/announcements/delist/6b2cc97959d1b25503eb4f50) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261224-2ec5cc097d) |
 | Dec 28, 2026 | XT.COM | DAG | spot | [XT Announcement on Hiding and Delisting DAG/USDT Trading Pair (2026-12-28)](https://xtsupport.zendesk.com/hc/en-us/articles/65710138854937) | [details](https://cryptomarkets.cc/listings/a/xt-20261223-e3297f6be6) |
+| Dec 28, 2026 | CEX.IO | ITALIANROT | not stated | [Asset Delisting Notice: January 20, 2027](https://support.cex.io/en/articles/19004359-asset-delisting-notice-january-20-2027) | [details](https://cryptomarkets.cc/listings/a/cex-io-20261214-474d0edaf3) |
 | Dec 28, 2026, 08:00 UTC | BingX | PEARL | futures | [BingX Delists PEARLUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18900948297999) | [details](https://cryptomarkets.cc/listings/a/bingx-20261225-f1f8171b8f) |
 | Dec 28, 2026, 13:00 UTC | Bitvavo | HFT | spot | [We will delist Hashflow (HFT)](https://support.bitvavo.com/hc/en-us/articles/54178449591313) | [details](https://cryptomarkets.cc/listings/a/bitvavo-20261217-1eba1db73d) |
 | Dec 28, 2026, 13:00 UTC | Bitvavo | AGI, PNT | spot | [We will delist Delysium (AGI) and Pheasant Network (PNT)](https://support.bitvavo.com/hc/en-us/articles/54175612046225) | [details](https://cryptomarkets.cc/listings/a/bitvavo-20261217-94378676d5) |
@@ -50,6 +51,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| not stated | BingX | named in the notice | not stated | [BingX Delists and Buys Back Some Assets](https://bingx.com/en-us/support/articles/18923629150223) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-5493fbe23a) |
 | not stated | Bitrue | named in the notice | futures | [Bitrue Futures to Delist USDT-Based Perpetual Pairs](https://support.bitrue.com/hc/en-001/articles/65831617118361) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261227-64392e3cc4) |
 | not stated | Crypto.com | named in the notice | spot | [Selected Spot Pairs delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2f5aa449fba77f2ab98500) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261226-1bca045bd5) |
 | Dec 25, 2026 | XT.COM | LUNA, CNPY, UP | futures | [XT.COM Announcement on the Delisting of LUNAUSDT, CNPYUSDT, and UPUSDT USDT-M Perpetual Futures (2026-12-25)](https://xtsupport.zendesk.com/hc/en-us/articles/65750798795417) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-54f20bff10) |
@@ -58,6 +60,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | not stated | KuCoin | named in the notice | margin | [KuCoin Will Delist Certain Margin Trading Services](https://www.kucoin.com/announcement/kucoin-margin-notice-261223?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261223-7dbdeb7dc5) |
 | Dec 26, 2026, 09:00 UTC | BingX | VRAX | futures | [BingX Delists VRAXUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18879670518543) | [details](https://cryptomarkets.cc/listings/a/bingx-20261223-5257acc76d) |
 | Dec 26, 2026, 09:00 UTC | BingX | MASK, CYBERLEEK, ICE, GTA6 | futures | [BingX Delists MASKUSDT, CYBERLEEKUSDT, ICEUSDT and GTA6USDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18879617973391) | [details](https://cryptomarkets.cc/listings/a/bingx-20261223-8d2dd434fd) |
+| Dec 25, 2026, 06:00 UTC | BigONE | ALPINE, BFT | spot | [Announcement on the Delisting ALPINE/USDT, BFT/USDT and Multiple Spot Trading Pairs](https://support.big.one/hc/en-us/articles/65703496367513) | [details](https://cryptomarkets.cc/listings/a/bigone-20261223-978aedcf03) |
 | Dec 25, 2026, 08:00 UTC | Gate | HEI, MITO, CARDS, CTK, LRC, ZBCN, HNT, CORE | futures | [Gate Will Delist HEI, MITO and 6 Other Tokens Perpetuals](https://www.gate.com/announcements/article/103447) | [details](https://cryptomarkets.cc/listings/a/gate-20261223-4d9a0393c4) |
 | not stated | Crypto.com | CTC | not stated | [CTC Have Been Delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2bc64059d1b25503eb4ee6) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261223-089f47ec5b) |
 | Dec 26, 2026 | Crypto.com | named in the notice | spot | [Delisting of Select Spot Pairs From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2b888159d1b25503eb4ebd) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261223-350b5c939b) |
@@ -88,8 +91,6 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 23, 2026 | XT.COM | KASPER, KANGO, KONAN, KSGEMS, ZND, KREX, WOLF, KASPY, KNIGHT | spot | [XT.COM Announcement on the Delisting of Selected Spot Trading Pairs (2026-12-23)](https://xtsupport.zendesk.com/hc/en-us/articles/65622353413273) | [details](https://cryptomarkets.cc/listings/a/xt-20261221-626c64311d) |
 | not stated | XT.COM | PIVX | spot | [XT Announcement on Hiding and Delisting PIVX/USDT Trading Pair](https://xtsupport.zendesk.com/hc/en-us/articles/65621976560281) | [details](https://cryptomarkets.cc/listings/a/xt-20261221-af235e35a0) |
 | not stated | Kraken | WBT, RIVER, OPEN, PUPS, RED, PLAY, PIPE, B2, Q | not stated | [Notice of delisting for WBT, RIVER, OPEN, PUPS, RED, PLAY, PIPE, B2, and Q for EEA clients](https://support.kraken.com/articles/delisting-eea-march-2027) | [details](https://cryptomarkets.cc/listings/a/kraken-20261221-d040e0032c) |
-| not stated | Crypto.com | EDGE | futures | [EDGEUSD-PERP Perpetual Contracts Has Been Delisted](https://crypto.com/exchange/announcements/delist/6b28c18959d1b25503eb4bda) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261221-a5a8b0b489) |
-| not stated | Kraken | named in the notice | not stated | [Notice of scheduled asset delistings - August 2026](https://status.kraken.com/incidents/7szt804285n6) | [details](https://cryptomarkets.cc/listings/a/kraken-20261219-d1fdb26f60) |
 
 ## Data
 
@@ -105,6 +106,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 - [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts): the same notices in your own Telegram, Discord or Slack, free and open source
 - [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins whose deposits or withdrawals are closed right now
 - [Until when a delisted coin can be withdrawn](https://cryptomarkets.cc/delistings/withdrawals), exchange by exchange
+- [exchange-delisting-warnings](https://github.com/cryptomarkets-cc/exchange-delisting-warnings): coins under a delisting warning now on Binance, Upbit, Bithumb, GOPAX and MEXC
 - [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now
 - [crypto-alert-prompts](https://github.com/cryptomarkets-cc/crypto-alert-prompts): prompts that make ChatGPT, Claude or Gemini check the delistings of your coins every morning
 - [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token
