@@ -106,6 +106,7 @@ def readme(rows: list, now: str, months: list) -> str:
         "- [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts): the same notices in your own Telegram, Discord or Slack, free and open source",
         "- [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins whose deposits or withdrawals are closed right now",
         f"- [Until when a delisted coin can be withdrawn]({SITE}/delistings/withdrawals), exchange by exchange",
+        "- [exchange-delisting-warnings](https://github.com/cryptomarkets-cc/exchange-delisting-warnings): coins under a delisting warning now on Binance, Upbit, Bithumb, GOPAX and MEXC",
         "- [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now",
         "- [crypto-alert-prompts](https://github.com/cryptomarkets-cc/crypto-alert-prompts): prompts that make ChatGPT, Claude or Gemini check the delistings of your coins every morning",
         "- [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token",
