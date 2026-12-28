@@ -108,6 +108,7 @@ def readme(rows: list, now: str, months: list) -> str:
         f"- [Until when a delisted coin can be withdrawn]({SITE}/delistings/withdrawals), exchange by exchange",
         "- [exchange-delisting-warnings](https://github.com/cryptomarkets-cc/exchange-delisting-warnings): coins under a delisting warning now on Binance, Upbit, Bithumb, GOPAX and MEXC",
         "- [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now",
+        "- [crypto-listings-delistings-2026](https://github.com/cryptomarkets-cc/crypto-listings-delistings-2026): the year in numbers, with every notice of 2026 as CSV",
         "- [crypto-alert-prompts](https://github.com/cryptomarkets-cc/crypto-alert-prompts): prompts that make ChatGPT, Claude or Gemini check the delistings of your coins every morning",
         "- [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token",
         "- [binance-launchpool-history](https://github.com/cryptomarkets-cc/binance-launchpool-history): every Launchpool project and its token's price since",
