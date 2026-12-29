@@ -1,10 +1,10 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 07:42 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 13:26 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
-**Next to leave an exchange:** SIMONSCAT (XT.COM, Dec 29, 2026); WAXP (Bitunix, Dec 31, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026); PYR (Bithumb, Jan 4, 2027); ZENT, DEGEN, SCR (OKX, Jan 4, 2027).
+**Next to leave an exchange:** SIMONSCAT (XT.COM, Dec 29, 2026); WAXP (Bitunix, Dec 31, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026); ACX (Gate, Jan 1, 2027); PYR (Bithumb, Jan 4, 2027).
 
 **By month:** [January 2027](january-2027.md) · [December 2026](december-2026.md)
 
@@ -20,6 +20,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 31, 2026 | Bybit | named in the notice | spot | [Bybit to Delist 2 Trading Pair(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-trading-pair-s-on-dec-31-2026--artdd1d1c188a61/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-32d5956754) |
 | Dec 31, 2026 | Bybit | SC, PRIME | not stated | [Bybit to Delist 2 Token(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-token-s-on-dec-31-2026--art127f381e87c4/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-9d76ee4f6b) |
 | Dec 31, 2026, 03:00 UTC | Bitget | ALICE, TLM, GPS, MOVE, TUT, AUCTION, ZBT, POWER, BSB | margin | [Bitget Spot Margin Announcement on Suspension of ALICE/USDT, TLM/USDT, GPS/USDT, MOVE/USDT, TUT/USDT, AUCTION/USDT, ZBT/USDT, POWER/USDT, BSB/USDT Margin…](https://www.bitget.com/support/articles/12560603904274) | [details](https://cryptomarkets.cc/listings/a/bitget-20261225-e802a35d43) |
+| Jan 1, 2027, 03:00 UTC | Gate | ACX | not stated | [Gate Announces the Delisting of Across Protocol (ACX)](https://www.gate.com/announcements/article/103542) | [details](https://cryptomarkets.cc/listings/a/gate-20261229-b114cc951d) |
 | Jan 4, 2027, 06:00 UTC | Bithumb | PYR | spot | [Termination of Trading Support for PYR](https://feed.bithumb.com/notice/1656038) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261204-7c1ee2ff4e) |
 | Jan 4, 2027, 08:00 UTC | OKX | ZENT, DEGEN, SCR | spot | [OKX to delist ZENT, DEGEN and SCR spot trading pairs](https://my.okx.com/en-eu/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs) | [details](https://cryptomarkets.cc/listings/a/okx-20261224-7c20b3f24e) |
 | Jan 4, 2027, 19:00 UTC | Coinbase | AXIS, AST, SHDW, HONEY, NOICE | spot | [Upcoming Trading Suspension: AXIS-USD, AST-USD, SHDW-USD, HONEY-USD and NOICE-USD](https://status.exchange.coinbase.com/incidents/kqbt0tt600z5) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261203-a47d2d39e2) |
