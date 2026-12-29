@@ -1,10 +1,10 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 02:09 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 07:42 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
-**Next to leave an exchange:** SIMONSCAT (XT.COM, Dec 29, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026); PYR (Bithumb, Jan 4, 2027); ZENT, DEGEN, SCR (OKX, Jan 4, 2027); AXIS, AST, SHDW, HONEY, NOICE (Coinbase, Jan 4, 2027).
+**Next to leave an exchange:** SIMONSCAT (XT.COM, Dec 29, 2026); WAXP (Bitunix, Dec 31, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026); PYR (Bithumb, Jan 4, 2027); ZENT, DEGEN, SCR (OKX, Jan 4, 2027).
 
 **By month:** [January 2027](january-2027.md) · [December 2026](december-2026.md)
 
@@ -14,8 +14,8 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 |---|---|---|---|---|---|
 | Dec 29, 2026 | XT.COM | named in the notice | futures | [XT.COM Announcement on the Delisting of Multiple USDT-M Perpetual Futures (2026-12-29)](https://xtsupport.zendesk.com/hc/en-us/articles/65742685234201) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-8b49b39c2f) |
 | Dec 29, 2026 | XT.COM | SIMONSCAT | spot | [XT Announcement on Hiding and Delisting SIMONSCAT/USDT Trading Pair (2026-12-29)](https://xtsupport.zendesk.com/hc/en-us/articles/65662185239065) | [details](https://cryptomarkets.cc/listings/a/xt-20261222-3fe44b23ef) |
-| Dec 29, 2026, 03:00 UTC | Bitget | BLESS, CLANKER, HNT, KGEN, RAVE, IRYS, VELVET, MYX | margin | [Bitget Spot Margin Announcement on Suspension of BLESS/USDT, CLANKER/USDT, HNT/USDT, KGEN/USDT, RAVE/USDT, IRYS/USDT, VELVET/USDT, O/USDT, MYX/USDT Margin…](https://www.bitget.com/support/articles/12560603903954) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-e92003a60c) |
 | Dec 30, 2026, 03:00 UTC | Bitget | US, BILL, SPACE, MAGMA, EVAA, B2, SKR, PRL, AEON | margin | [Bitget Spot Margin Announcement on Suspension of US/USDT, BILL/USDT, SPACE/USDT, MAGMA/USDT, EVAA/USDT, B2/USDT, SKR/USDT, PRL/USDT, AEON/USDT Margin Trading…](https://www.bitget.com/support/articles/12560603903955) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-022b2cb328) |
+| Dec 31, 2026 | Bitunix | WAXP | not stated | [Bitunix to Delist WAXP From the Platform (2026-12-31)](https://support.bitunix.com/hc/en-us/articles/65883962282137) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261229-b93931766d) |
 | Dec 31, 2026 | Bitget | AIAV, A8, 10SET | spot | [Notice of Delisting 3 Spot Trading Pairs on December 31, 2026](https://www.bitget.com/support/articles/12560603904270) | [details](https://cryptomarkets.cc/listings/a/bitget-20261225-ebe59be24d) |
 | Dec 31, 2026 | Bybit | named in the notice | spot | [Bybit to Delist 2 Trading Pair(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-trading-pair-s-on-dec-31-2026--artdd1d1c188a61/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-32d5956754) |
 | Dec 31, 2026 | Bybit | SC, PRIME | not stated | [Bybit to Delist 2 Token(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-token-s-on-dec-31-2026--art127f381e87c4/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-9d76ee4f6b) |
@@ -23,6 +23,8 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Jan 4, 2027, 06:00 UTC | Bithumb | PYR | spot | [Termination of Trading Support for PYR](https://feed.bithumb.com/notice/1656038) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261204-7c1ee2ff4e) |
 | Jan 4, 2027, 08:00 UTC | OKX | ZENT, DEGEN, SCR | spot | [OKX to delist ZENT, DEGEN and SCR spot trading pairs](https://my.okx.com/en-eu/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs) | [details](https://cryptomarkets.cc/listings/a/okx-20261224-7c20b3f24e) |
 | Jan 4, 2027, 19:00 UTC | Coinbase | AXIS, AST, SHDW, HONEY, NOICE | spot | [Upcoming Trading Suspension: AXIS-USD, AST-USD, SHDW-USD, HONEY-USD and NOICE-USD](https://status.exchange.coinbase.com/incidents/kqbt0tt600z5) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261203-a47d2d39e2) |
+| Jan 5, 2027 | XT.COM | named in the notice | spot | [XT.COM Announcement on the Delisting of Selected Spot Trading Pairs (2027-01-05)](https://xtsupport.zendesk.com/hc/en-us/articles/65891549051929) | [details](https://cryptomarkets.cc/listings/a/xt-20261229-63a0e64237) |
+| Jan 5, 2027 | XT.COM | SSLX, LINKS, TSE | spot | [XT Announcement on Hiding and Delisting SSLX/USDC, LINKS/USDT and TSE/USDT Trading Pairs (2027-01-05)](https://xtsupport.zendesk.com/hc/en-us/articles/65886901886233) | [details](https://cryptomarkets.cc/listings/a/xt-20261229-b029d128db) |
 | Jan 5, 2027 | Bitunix | AGI, APU, LAVA | not stated | [Bitunix to Delist AGI, APU, LAVA From the Platform (2027-01-05)](https://support.bitunix.com/hc/en-us/articles/65735380460057) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261224-a51e8c9f2a) |
 | Jan 5, 2027, 03:00 UTC | Bitget | KAT, GMT, AEVO, USUAL, ONT, JOE, CYBER, BICO, PIXEL, MIRA | margin | [Bitget Spot Margin Announcement on Suspension of KAT/USDT, GMT/USDT, AEVO/USDT, USUAL/USDT, ONT/USDT, JOE/USDT, CYBER/USDT, BICO/USDT, PIXEL/USDT, MIRA/USDT…](https://www.bitget.com/support/articles/12560603904406) | [details](https://cryptomarkets.cc/listings/a/bitget-20261228-7520efff00) |
 | Jan 6, 2027 | CoinSpot | REN | not stated | [CoinSpot will be delisting Ren (REN)](https://coinspot.zendesk.com/hc/en-us/articles/18887549975823) | [details](https://cryptomarkets.cc/listings/a/coinspot-au-20261224-fcf7192b30) |
@@ -82,9 +84,9 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 22, 2026, 19:00 UTC | BingX | QLD, QTUMUS | futures | [BingX Delists QLDUSDT and QTUMUSUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18866397461903) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-61db61dac6) |
 | Dec 25, 2026 | Bitunix | SHLD | futures | [Bitunix to Delist SHLDUSDT Perpetual Futures Trading Pair (2026-12-25)](https://support.bitunix.com/hc/en-us/articles/65665031257753) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261222-7619cdb551) |
 | Dec 25, 2026 | Bitunix | L3 | not stated | [Bitunix to Delist L3 From the Platform (2026-12-25)](https://support.bitunix.com/hc/en-us/articles/65663231685785) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261222-4001b8de2f) |
+| Dec 29, 2026, 03:00 UTC | Bitget | BLESS, CLANKER, HNT, KGEN, RAVE, IRYS, VELVET, MYX | margin | [Bitget Spot Margin Announcement on Suspension of BLESS/USDT, CLANKER/USDT, HNT/USDT, KGEN/USDT, RAVE/USDT, IRYS/USDT, VELVET/USDT, O/USDT, MYX/USDT Margin…](https://www.bitget.com/support/articles/12560603903954) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-e92003a60c) |
 | Dec 22, 2026, 01:30 UTC | BingX | TOWNS, SOPH | futures | [BingX Delists TOWNS and SOPH for Standard Futures](https://bingx.com/en-us/support/articles/18861336576143) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-6b82fc0d8f) |
 | not stated | Crypto.com | HPP, GODS | not stated | [HPP, GODS Have Been Delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2a3ce959d1b25503eb4db6) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261222-5a4555a271) |
-| Dec 22, 2026, 17:00 UTC | Coinbase | IMX | spot | [Upcoming Trading Suspension: IMX-USDT](https://status.exchange.coinbase.com/incidents/p1r95d9y08q2) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261221-37b2a39f30) |
 
 ## Data
 
