@@ -1,6 +1,6 @@
 # Crypto delistings in December 2026
 
-As of Dec 29, 2026, 13:26 UTC, 21 exchanges have announced removals of 357 coins that take effect in December 2026, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
+As of Dec 29, 2026, 19:18 UTC, 21 exchanges have announced removals of 368 coins that take effect in December 2026, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -128,6 +128,10 @@ As of Dec 29, 2026, 13:26 UTC, 21 exchanges have announced removals of 357 coins
 | Dec 28, 2026, 08:00 UTC | BingX | PEARL | futures | [BingX Delists PEARLUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18900948297999) | [details](https://cryptomarkets.cc/listings/a/bingx-20261225-f1f8171b8f) |
 | Dec 28, 2026, 13:00 UTC | Bitvavo | HFT | spot | [We will delist Hashflow (HFT)](https://support.bitvavo.com/hc/en-us/articles/54178449591313) | [details](https://cryptomarkets.cc/listings/a/bitvavo-20261217-1eba1db73d) |
 | Dec 28, 2026, 13:00 UTC | Bitvavo | AGI, PNT | spot | [We will delist Delysium (AGI) and Pheasant Network (PNT)](https://support.bitvavo.com/hc/en-us/articles/54175612046225) | [details](https://cryptomarkets.cc/listings/a/bitvavo-20261217-94378676d5) |
+| Dec 28, 2026, 19:00 UTC | BingX | AAPU, DFEN, METU, GGLL | futures | [BingX Delists AAPUUSDT, DFENUSDT, METUUSDT and GGLLUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18924793790991) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-8dc13d54a2) |
+| Dec 28, 2026, 19:00 UTC | BingX | CONL, MSFU, YINN, AMZU | futures | [BingX Delists CONLUSDT, MSFUUSDT, YINNUSDT and AMZUUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18924756702991) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-1ba917f50c) |
+| Dec 28, 2026, 19:00 UTC | BingX | LASERTEC | futures | [BingX Delists LASERTECUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18924000393103) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-b871b8b882) |
+| Dec 28, 2026, 19:00 UTC | BingX | AMT, SILJ | futures | [BingX Delists AMTUSDT and SILJUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18922983359503) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-c4fb23c8b5) |
 | Dec 29, 2026 | XT.COM | SIMONSCAT | spot | [XT Announcement on Hiding and Delisting SIMONSCAT/USDT Trading Pair (2026-12-29)](https://xtsupport.zendesk.com/hc/en-us/articles/65662185239065) | [details](https://cryptomarkets.cc/listings/a/xt-20261222-3fe44b23ef) |
 | Dec 29, 2026, 03:00 UTC | Bitget | BLESS, CLANKER, HNT, KGEN, RAVE, IRYS, VELVET, MYX | margin | [Bitget Spot Margin Announcement on Suspension of BLESS/USDT, CLANKER/USDT, HNT/USDT, KGEN/USDT, RAVE/USDT, IRYS/USDT, VELVET/USDT, O/USDT, MYX/USDT Margin…](https://www.bitget.com/support/articles/12560603903954) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-e92003a60c) |
 | Dec 30, 2026, 03:00 UTC | Bitget | US, BILL, SPACE, MAGMA, EVAA, B2, SKR, PRL, AEON | margin | [Bitget Spot Margin Announcement on Suspension of US/USDT, BILL/USDT, SPACE/USDT, MAGMA/USDT, EVAA/USDT, B2/USDT, SKR/USDT, PRL/USDT, AEON/USDT Margin Trading…](https://www.bitget.com/support/articles/12560603903955) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-022b2cb328) |

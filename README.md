@@ -1,6 +1,6 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 13:26 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 19:18 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
@@ -48,7 +48,11 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| Dec 28, 2026, 19:00 UTC | BingX | AAPU, DFEN, METU, GGLL | futures | [BingX Delists AAPUUSDT, DFENUSDT, METUUSDT and GGLLUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18924793790991) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-8dc13d54a2) |
+| Dec 28, 2026, 19:00 UTC | BingX | CONL, MSFU, YINN, AMZU | futures | [BingX Delists CONLUSDT, MSFUUSDT, YINNUSDT and AMZUUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18924756702991) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-1ba917f50c) |
+| Dec 28, 2026, 19:00 UTC | BingX | LASERTEC | futures | [BingX Delists LASERTECUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18924000393103) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-b871b8b882) |
 | not stated | BingX | named in the notice | not stated | [BingX Delists and Buys Back Some Assets](https://bingx.com/en-us/support/articles/18923629150223) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-5493fbe23a) |
+| Dec 28, 2026, 19:00 UTC | BingX | AMT, SILJ | futures | [BingX Delists AMTUSDT and SILJUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18922983359503) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-c4fb23c8b5) |
 | Dec 28, 2026 | Bitrue | named in the notice | spot | [Delisting of Spot Trading Pair - December 28, 2026](https://support.bitrue.com/hc/en-001/articles/65853826910361) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261228-be9711524b) |
 | not stated | Crypto.com | INIT | futures | [INITUSD-PERP Perpetual Contracts Has Been Delisted](https://crypto.com/exchange/announcements/delist/6b321c1959d1b25503eb5014) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261228-5c077b5202) |
 | not stated | Bitrue | named in the notice | futures | [Bitrue Futures to Delist USDT-Based Perpetual Pairs](https://support.bitrue.com/hc/en-001/articles/65831617118361) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261227-64392e3cc4) |
@@ -84,10 +88,6 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 24, 2026, 07:00 UTC | MEXC | MONTRA | futures | [Delisting of MONTRAUSDT Perpetual Futures Pair \[Dec 24, 2026, 07:00 (UTC)\]](https://www.mexc.com/announcements/article/delisting-of-montrausdt-perpetual-futures-pair-dec-24-2026-07-17827791540480) | [details](https://cryptomarkets.cc/listings/a/mexc-20261222-9287b26dc7) |
 | Dec 22, 2026, 19:00 UTC | BingX | QLD, QTUMUS | futures | [BingX Delists QLDUSDT and QTUMUSUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18866397461903) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-61db61dac6) |
 | Dec 25, 2026 | Bitunix | SHLD | futures | [Bitunix to Delist SHLDUSDT Perpetual Futures Trading Pair (2026-12-25)](https://support.bitunix.com/hc/en-us/articles/65665031257753) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261222-7619cdb551) |
-| Dec 25, 2026 | Bitunix | L3 | not stated | [Bitunix to Delist L3 From the Platform (2026-12-25)](https://support.bitunix.com/hc/en-us/articles/65663231685785) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261222-4001b8de2f) |
-| Dec 29, 2026, 03:00 UTC | Bitget | BLESS, CLANKER, HNT, KGEN, RAVE, IRYS, VELVET, MYX | margin | [Bitget Spot Margin Announcement on Suspension of BLESS/USDT, CLANKER/USDT, HNT/USDT, KGEN/USDT, RAVE/USDT, IRYS/USDT, VELVET/USDT, O/USDT, MYX/USDT Margin…](https://www.bitget.com/support/articles/12560603903954) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-e92003a60c) |
-| Dec 22, 2026, 01:30 UTC | BingX | TOWNS, SOPH | futures | [BingX Delists TOWNS and SOPH for Standard Futures](https://bingx.com/en-us/support/articles/18861336576143) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-6b82fc0d8f) |
-| not stated | Crypto.com | HPP, GODS | not stated | [HPP, GODS Have Been Delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2a3ce959d1b25503eb4db6) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261222-5a4555a271) |
 
 ## Data
 
