@@ -1,6 +1,6 @@
 # Crypto delistings in December 2026
 
-As of Dec 28, 2026, 19:15 UTC, 21 exchanges have announced removals of 356 coins that take effect in December 2026, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
+As of Dec 29, 2026, 02:09 UTC, 21 exchanges have announced removals of 356 coins that take effect in December 2026, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|

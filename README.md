@@ -1,10 +1,10 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 28, 2026, 19:15 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 02:09 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
-**Next to leave an exchange:** DAG (XT.COM, Dec 28, 2026); ITALIANROT (CEX.IO, Dec 28, 2026); SIMONSCAT (XT.COM, Dec 29, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026); PYR (Bithumb, Jan 4, 2027).
+**Next to leave an exchange:** SIMONSCAT (XT.COM, Dec 29, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026); PYR (Bithumb, Jan 4, 2027); ZENT, DEGEN, SCR (OKX, Jan 4, 2027); AXIS, AST, SHDW, HONEY, NOICE (Coinbase, Jan 4, 2027).
 
 **By month:** [January 2027](january-2027.md) · [December 2026](december-2026.md)
 
@@ -12,11 +12,6 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
-| Dec 28, 2026 | Bitrue | named in the notice | spot | [Delisting of Spot Trading Pair - December 28, 2026](https://support.bitrue.com/hc/en-001/articles/65853826910361) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261228-be9711524b) |
-| Dec 28, 2026 | Bitunix | named in the notice | not stated | [Bitunix to Cease Support for USDT, ETH, SCR on Scroll Network (2026-12-28)](https://support.bitunix.com/hc/en-us/articles/65776265528473) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261225-f383afbf16) |
-| Dec 28, 2026 | Crypto.com | INIT | futures | [Delisting of INITUSD-PERP Perpetual Contract](https://crypto.com/exchange/announcements/delist/6b2cc97959d1b25503eb4f50) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261224-2ec5cc097d) |
-| Dec 28, 2026 | XT.COM | DAG | spot | [XT Announcement on Hiding and Delisting DAG/USDT Trading Pair (2026-12-28)](https://xtsupport.zendesk.com/hc/en-us/articles/65710138854937) | [details](https://cryptomarkets.cc/listings/a/xt-20261223-e3297f6be6) |
-| Dec 28, 2026 | CEX.IO | ITALIANROT | not stated | [Asset Delisting Notice: January 20, 2027](https://support.cex.io/en/articles/19004359-asset-delisting-notice-january-20-2027) | [details](https://cryptomarkets.cc/listings/a/cex-io-20261214-474d0edaf3) |
 | Dec 29, 2026 | XT.COM | named in the notice | futures | [XT.COM Announcement on the Delisting of Multiple USDT-M Perpetual Futures (2026-12-29)](https://xtsupport.zendesk.com/hc/en-us/articles/65742685234201) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-8b49b39c2f) |
 | Dec 29, 2026 | XT.COM | SIMONSCAT | spot | [XT Announcement on Hiding and Delisting SIMONSCAT/USDT Trading Pair (2026-12-29)](https://xtsupport.zendesk.com/hc/en-us/articles/65662185239065) | [details](https://cryptomarkets.cc/listings/a/xt-20261222-3fe44b23ef) |
 | Dec 29, 2026, 03:00 UTC | Bitget | BLESS, CLANKER, HNT, KGEN, RAVE, IRYS, VELVET, MYX | margin | [Bitget Spot Margin Announcement on Suspension of BLESS/USDT, CLANKER/USDT, HNT/USDT, KGEN/USDT, RAVE/USDT, IRYS/USDT, VELVET/USDT, O/USDT, MYX/USDT Margin…](https://www.bitget.com/support/articles/12560603903954) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-e92003a60c) |
@@ -51,14 +46,18 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
 | not stated | BingX | named in the notice | not stated | [BingX Delists and Buys Back Some Assets](https://bingx.com/en-us/support/articles/18923629150223) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-5493fbe23a) |
+| Dec 28, 2026 | Bitrue | named in the notice | spot | [Delisting of Spot Trading Pair - December 28, 2026](https://support.bitrue.com/hc/en-001/articles/65853826910361) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261228-be9711524b) |
 | not stated | Crypto.com | INIT | futures | [INITUSD-PERP Perpetual Contracts Has Been Delisted](https://crypto.com/exchange/announcements/delist/6b321c1959d1b25503eb5014) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261228-5c077b5202) |
 | not stated | Bitrue | named in the notice | futures | [Bitrue Futures to Delist USDT-Based Perpetual Pairs](https://support.bitrue.com/hc/en-001/articles/65831617118361) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261227-64392e3cc4) |
 | not stated | Crypto.com | named in the notice | spot | [Selected Spot Pairs delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2f5aa449fba77f2ab98500) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261226-1bca045bd5) |
 | Dec 28, 2026, 08:00 UTC | BingX | PEARL | futures | [BingX Delists PEARLUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18900948297999) | [details](https://cryptomarkets.cc/listings/a/bingx-20261225-f1f8171b8f) |
+| Dec 28, 2026 | Bitunix | named in the notice | not stated | [Bitunix to Cease Support for USDT, ETH, SCR on Scroll Network (2026-12-28)](https://support.bitunix.com/hc/en-us/articles/65776265528473) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261225-f383afbf16) |
 | Dec 25, 2026 | XT.COM | LUNA, CNPY, UP | futures | [XT.COM Announcement on the Delisting of LUNAUSDT, CNPYUSDT, and UPUSDT USDT-M Perpetual Futures (2026-12-25)](https://xtsupport.zendesk.com/hc/en-us/articles/65750798795417) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-54f20bff10) |
 | Dec 25, 2026 | Bitunix | CORE, ZBCN | futures | [Bitunix to Delist COREUSDT, ZBCNUSDT Perpetual Futures Trading Pair (2026-12-25)](https://support.bitunix.com/hc/en-us/articles/65731963788697) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261224-3af5fa5fa1) |
 | not stated | Bitrue | EVR | spot | [Bitrue Will Delist Evernode (EVR)](https://support.bitrue.com/hc/en-001/articles/65731809583385) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261224-e18df95237) |
+| Dec 28, 2026 | Crypto.com | INIT | futures | [Delisting of INITUSD-PERP Perpetual Contract](https://crypto.com/exchange/announcements/delist/6b2cc97959d1b25503eb4f50) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261224-2ec5cc097d) |
 | not stated | KuCoin | named in the notice | margin | [KuCoin Will Delist Certain Margin Trading Services](https://www.kucoin.com/announcement/kucoin-margin-notice-261223?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261223-7dbdeb7dc5) |
+| Dec 28, 2026 | XT.COM | DAG | spot | [XT Announcement on Hiding and Delisting DAG/USDT Trading Pair (2026-12-28)](https://xtsupport.zendesk.com/hc/en-us/articles/65710138854937) | [details](https://cryptomarkets.cc/listings/a/xt-20261223-e3297f6be6) |
 | Dec 26, 2026, 09:00 UTC | BingX | VRAX | futures | [BingX Delists VRAXUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18879670518543) | [details](https://cryptomarkets.cc/listings/a/bingx-20261223-5257acc76d) |
 | Dec 26, 2026, 09:00 UTC | BingX | MASK, CYBERLEEK, ICE, GTA6 | futures | [BingX Delists MASKUSDT, CYBERLEEKUSDT, ICEUSDT and GTA6USDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18879617973391) | [details](https://cryptomarkets.cc/listings/a/bingx-20261223-8d2dd434fd) |
 | Dec 25, 2026, 06:00 UTC | BigONE | ALPINE, BFT | spot | [Announcement on the Delisting ALPINE/USDT, BFT/USDT and Multiple Spot Trading Pairs](https://support.big.one/hc/en-us/articles/65703496367513) | [details](https://cryptomarkets.cc/listings/a/bigone-20261223-978aedcf03) |
@@ -86,10 +85,6 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 22, 2026, 01:30 UTC | BingX | TOWNS, SOPH | futures | [BingX Delists TOWNS and SOPH for Standard Futures](https://bingx.com/en-us/support/articles/18861336576143) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-6b82fc0d8f) |
 | not stated | Crypto.com | HPP, GODS | not stated | [HPP, GODS Have Been Delisted From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b2a3ce959d1b25503eb4db6) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261222-5a4555a271) |
 | Dec 22, 2026, 17:00 UTC | Coinbase | IMX | spot | [Upcoming Trading Suspension: IMX-USDT](https://status.exchange.coinbase.com/incidents/p1r95d9y08q2) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261221-37b2a39f30) |
-| Dec 21, 2026, 19:00 UTC | BingX | KWEB | futures | [BingX Delists KWEBUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18854532067343) | [details](https://cryptomarkets.cc/listings/a/bingx-20261221-73cffa92f3) |
-| Dec 25, 2026 | Bitrue | DAG, DOR | not stated | [Delisting of Multiple Assets from Bitrue - December 25, 2026](https://support.bitrue.com/hc/en-001/articles/65627606980249) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261221-ad024e8627) |
-| Dec 25, 2026 | KuCoin | 2U2, BDX, ESIM | futures | [KuCoin Futures Will Delist Multiple Perpetual Contracts and Related Services (2026-12-25)](https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-multiple-perpetual-contracts-and-related-services-2026-12-25?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261221-15ce4f0a1d) |
-| Dec 23, 2026 | XT.COM | KASPER, KANGO, KONAN, KSGEMS, ZND, KREX, WOLF, KASPY, KNIGHT | spot | [XT.COM Announcement on the Delisting of Selected Spot Trading Pairs (2026-12-23)](https://xtsupport.zendesk.com/hc/en-us/articles/65622353413273) | [details](https://cryptomarkets.cc/listings/a/xt-20261221-626c64311d) |
 
 ## Data
 
