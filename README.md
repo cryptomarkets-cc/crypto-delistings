@@ -1,10 +1,10 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 19:18 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 30, 2026, 01:28 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
-**Next to leave an exchange:** SIMONSCAT (XT.COM, Dec 29, 2026); WAXP (Bitunix, Dec 31, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026); ACX (Gate, Jan 1, 2027); PYR (Bithumb, Jan 4, 2027).
+**Next to leave an exchange:** WAXP (Bitunix, Dec 31, 2026); AIAV, A8, 10SET (Bitget, Dec 31, 2026); SC, PRIME (Bybit, Dec 31, 2026); ACX (Gate, Jan 1, 2027); PYR (Bithumb, Jan 4, 2027); ZENT, DEGEN, SCR (OKX, Jan 4, 2027).
 
 **By month:** [January 2027](january-2027.md) · [December 2026](december-2026.md)
 
@@ -12,8 +12,6 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
-| Dec 29, 2026 | XT.COM | named in the notice | futures | [XT.COM Announcement on the Delisting of Multiple USDT-M Perpetual Futures (2026-12-29)](https://xtsupport.zendesk.com/hc/en-us/articles/65742685234201) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-8b49b39c2f) |
-| Dec 29, 2026 | XT.COM | SIMONSCAT | spot | [XT Announcement on Hiding and Delisting SIMONSCAT/USDT Trading Pair (2026-12-29)](https://xtsupport.zendesk.com/hc/en-us/articles/65662185239065) | [details](https://cryptomarkets.cc/listings/a/xt-20261222-3fe44b23ef) |
 | Dec 30, 2026, 03:00 UTC | Bitget | US, BILL, SPACE, MAGMA, EVAA, B2, SKR, PRL, AEON | margin | [Bitget Spot Margin Announcement on Suspension of US/USDT, BILL/USDT, SPACE/USDT, MAGMA/USDT, EVAA/USDT, B2/USDT, SKR/USDT, PRL/USDT, AEON/USDT Margin Trading…](https://www.bitget.com/support/articles/12560603903955) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-022b2cb328) |
 | Dec 31, 2026 | Bitunix | WAXP | not stated | [Bitunix to Delist WAXP From the Platform (2026-12-31)](https://support.bitunix.com/hc/en-us/articles/65883962282137) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261229-b93931766d) |
 | Dec 31, 2026 | Bitget | AIAV, A8, 10SET | spot | [Notice of Delisting 3 Spot Trading Pairs on December 31, 2026](https://www.bitget.com/support/articles/12560603904270) | [details](https://cryptomarkets.cc/listings/a/bitget-20261225-ebe59be24d) |
@@ -60,6 +58,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 28, 2026, 08:00 UTC | BingX | PEARL | futures | [BingX Delists PEARLUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18900948297999) | [details](https://cryptomarkets.cc/listings/a/bingx-20261225-f1f8171b8f) |
 | Dec 28, 2026 | Bitunix | named in the notice | not stated | [Bitunix to Cease Support for USDT, ETH, SCR on Scroll Network (2026-12-28)](https://support.bitunix.com/hc/en-us/articles/65776265528473) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261225-f383afbf16) |
 | Dec 25, 2026 | XT.COM | LUNA, CNPY, UP | futures | [XT.COM Announcement on the Delisting of LUNAUSDT, CNPYUSDT, and UPUSDT USDT-M Perpetual Futures (2026-12-25)](https://xtsupport.zendesk.com/hc/en-us/articles/65750798795417) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-54f20bff10) |
+| Dec 29, 2026 | XT.COM | named in the notice | futures | [XT.COM Announcement on the Delisting of Multiple USDT-M Perpetual Futures (2026-12-29)](https://xtsupport.zendesk.com/hc/en-us/articles/65742685234201) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-8b49b39c2f) |
 | Dec 25, 2026 | Bitunix | CORE, ZBCN | futures | [Bitunix to Delist COREUSDT, ZBCNUSDT Perpetual Futures Trading Pair (2026-12-25)](https://support.bitunix.com/hc/en-us/articles/65731963788697) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261224-3af5fa5fa1) |
 | not stated | Bitrue | EVR | spot | [Bitrue Will Delist Evernode (EVR)](https://support.bitrue.com/hc/en-001/articles/65731809583385) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261224-e18df95237) |
 | Dec 28, 2026 | Crypto.com | INIT | futures | [Delisting of INITUSD-PERP Perpetual Contract](https://crypto.com/exchange/announcements/delist/6b2cc97959d1b25503eb4f50) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261224-2ec5cc097d) |
@@ -87,7 +86,6 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 22, 2026 | Binance | INIT | margin | [Binance Margin Will Delist INIT on 2026-12-22](https://www.binance.com/en/support/announcement/detail/90398ab833ac40a19203b2f75474c107) | [details](https://cryptomarkets.cc/listings/a/binance-20261222-bb3b924e97) |
 | Dec 24, 2026, 07:00 UTC | MEXC | MONTRA | futures | [Delisting of MONTRAUSDT Perpetual Futures Pair \[Dec 24, 2026, 07:00 (UTC)\]](https://www.mexc.com/announcements/article/delisting-of-montrausdt-perpetual-futures-pair-dec-24-2026-07-17827791540480) | [details](https://cryptomarkets.cc/listings/a/mexc-20261222-9287b26dc7) |
 | Dec 22, 2026, 19:00 UTC | BingX | QLD, QTUMUS | futures | [BingX Delists QLDUSDT and QTUMUSUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18866397461903) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-61db61dac6) |
-| Dec 25, 2026 | Bitunix | SHLD | futures | [Bitunix to Delist SHLDUSDT Perpetual Futures Trading Pair (2026-12-25)](https://support.bitunix.com/hc/en-us/articles/65665031257753) | [details](https://cryptomarkets.cc/listings/a/bitunix-20261222-7619cdb551) |
 
 ## Data
 
