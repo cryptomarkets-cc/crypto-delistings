@@ -1,6 +1,6 @@
 # Crypto delistings calendar: a free delisting tracker
 
-Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 30, 2026, 13:22 UTC.
+Which coins crypto exchanges are delisting, and when trading ends: Binance, Coinbase, Kraken, OKX, Bybit, Upbit, Bithumb, KuCoin, Gate, MEXC and more. Rebuilt four times a day from the exchanges' own notices. Updated Dec 30, 2026, 19:15 UTC.
 
 **Do you hold one of these coins?** Free tool, no account: [check your coins](https://cryptomarkets.cc/check) and see at once which exchanges are delisting them and when. Or get [free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser.
 
@@ -19,6 +19,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 31, 2026, 01:30 UTC | KuCoin | named in the notice | convert | [KuCoin Convert Will Delist These Tokens](https://www.kucoin.com/announcement/en-kucoin-convert-will-delist-261230?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261230-b702b48f33) |
 | Dec 31, 2026, 03:00 UTC | Bitget | ALICE, TLM, GPS, MOVE, TUT, AUCTION, ZBT, POWER, BSB | margin | [Bitget Spot Margin Announcement on Suspension of ALICE/USDT, TLM/USDT, GPS/USDT, MOVE/USDT, TUT/USDT, AUCTION/USDT, ZBT/USDT, POWER/USDT, BSB/USDT Margin…](https://www.bitget.com/support/articles/12560603904274) | [details](https://cryptomarkets.cc/listings/a/bitget-20261225-e802a35d43) |
 | Dec 31, 2026, 08:00 UTC | Gate | BROCCOLIF3B, KOMA, BULLA, FLR, MTL, UP, PROMPT, KII, AGT, PLAY | futures | [Gate Will Delist BROCCOLIF3B, KOMA and 8 Other Tokens Perpetuals](https://www.gate.com/announcements/article/103552) | [details](https://cryptomarkets.cc/listings/a/gate-20261230-975614340f) |
+| Dec 31, 2026, 14:00 UTC | Gate | PAPER | futures | [Gate to Delist PAPER Pre-Market Contract Trading](https://www.gate.com/announcements/article/103560) | [details](https://cryptomarkets.cc/listings/a/gate-20261230-123dcf5237) |
 | Jan 1, 2027 | Crypto.com | VINE | futures | [Delisting of VINEUSD-PERP Perpetual Contract](https://crypto.com/exchange/announcements/delist/6b34bae249fba77f2ab98688) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261230-e4e0f59522) |
 | Jan 1, 2027 | Crypto.com | named in the notice | spot | [Delisting of Select Spot Pairs From the Crypto.com Exchange (Advanced Trading Platform)](https://crypto.com/exchange/announcements/delist/6b34baa049fba77f2ab9867f) | [details](https://cryptomarkets.cc/listings/a/cryptocom-20261230-5e1e970205) |
 | Jan 1, 2027, 03:00 UTC | Gate | ACX | not stated | [Gate Announces the Delisting of Across Protocol (ACX)](https://www.gate.com/announcements/article/103542) | [details](https://cryptomarkets.cc/listings/a/gate-20261229-b114cc951d) |
@@ -57,7 +58,6 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
-| not stated | Gate | PAPER | futures | [Gate to Delist PAPER Pre-Market Contract Trading](https://www.gate.com/announcements/article/103560) | [details](https://cryptomarkets.cc/listings/a/gate-20261230-123dcf5237) |
 | not stated | Bitrue | UP | futures | [Bitrue Futures to Delist USDT-Based Perpetual Pair:UP](https://support.bitrue.com/hc/en-001/articles/65933424766489) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261230-98470632a1) |
 | Dec 28, 2026, 19:00 UTC | BingX | AAPU, DFEN, METU, GGLL | futures | [BingX Delists AAPUUSDT, DFENUSDT, METUUSDT and GGLLUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18924793790991) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-8dc13d54a2) |
 | Dec 28, 2026, 19:00 UTC | BingX | CONL, MSFU, YINN, AMZU | futures | [BingX Delists CONLUSDT, MSFUUSDT, YINNUSDT and AMZUUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18924756702991) | [details](https://cryptomarkets.cc/listings/a/bingx-20261228-1ba917f50c) |
@@ -97,6 +97,7 @@ Which coins crypto exchanges are delisting, and when trading ends: Binance, Coin
 | Dec 24, 2026, 07:00 UTC | BingX | MONTRA | futures | [BingX Delists MONTRAUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18867584276495) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-57dc964bdf) |
 | Dec 25, 2026, 07:00 UTC | BingX | LYN, RIO, TRUTH, CLO | spot | [BingX Will Delist LYN, RIO, TRUTH and CLO From Spot Trading & Other Services](https://bingx.com/en-us/support/articles/18866833940111) | [details](https://cryptomarkets.cc/listings/a/bingx-20261222-0a6bc379c3) |
 | Dec 22, 2026 | Binance | INIT | margin | [Binance Margin Will Delist INIT on 2026-12-22](https://www.binance.com/en/support/announcement/detail/90398ab833ac40a19203b2f75474c107) | [details](https://cryptomarkets.cc/listings/a/binance-20261222-bb3b924e97) |
+| Dec 24, 2026, 07:00 UTC | MEXC | MONTRA | futures | [Delisting of MONTRAUSDT Perpetual Futures Pair \[Dec 24, 2026, 07:00 (UTC)\]](https://www.mexc.com/announcements/article/delisting-of-montrausdt-perpetual-futures-pair-dec-24-2026-07-17827791540480) | [details](https://cryptomarkets.cc/listings/a/mexc-20261222-9287b26dc7) |
 
 ## Data
 

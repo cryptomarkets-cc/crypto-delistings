@@ -1,6 +1,6 @@
 # Crypto delistings in December 2026
 
-As of Dec 30, 2026, 13:22 UTC, 21 exchanges have announced removals of 375 coins that take effect in December 2026, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
+As of Dec 30, 2026, 19:15 UTC, 21 exchanges have announced removals of 376 coins that take effect in December 2026, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -140,6 +140,7 @@ As of Dec 30, 2026, 13:22 UTC, 21 exchanges have announced removals of 375 coins
 | Dec 31, 2026 | Bybit | SC, PRIME | not stated | [Bybit to Delist 2 Token(s) on Dec 31, 2026](https://announcements.bybit.com/en-US/article/bybit-to-delist-2-token-s-on-dec-31-2026--art127f381e87c4/) | [details](https://cryptomarkets.cc/listings/a/bybit-20261224-9d76ee4f6b) |
 | Dec 31, 2026, 03:00 UTC | Bitget | ALICE, TLM, GPS, MOVE, TUT, AUCTION, ZBT, POWER, BSB | margin | [Bitget Spot Margin Announcement on Suspension of ALICE/USDT, TLM/USDT, GPS/USDT, MOVE/USDT, TUT/USDT, AUCTION/USDT, ZBT/USDT, POWER/USDT, BSB/USDT Margin…](https://www.bitget.com/support/articles/12560603904274) | [details](https://cryptomarkets.cc/listings/a/bitget-20261225-e802a35d43) |
 | Dec 31, 2026, 08:00 UTC | Gate | BROCCOLIF3B, KOMA, BULLA, FLR, MTL, UP, PROMPT, KII, AGT, PLAY | futures | [Gate Will Delist BROCCOLIF3B, KOMA and 8 Other Tokens Perpetuals](https://www.gate.com/announcements/article/103552) | [details](https://cryptomarkets.cc/listings/a/gate-20261230-975614340f) |
+| Dec 31, 2026, 14:00 UTC | Gate | PAPER | futures | [Gate to Delist PAPER Pre-Market Contract Trading](https://www.gate.com/announcements/article/103560) | [details](https://cryptomarkets.cc/listings/a/gate-20261230-123dcf5237) |
 
 Live version with prices, in nine languages: https://cryptomarkets.cc/delistings/december-2026
 
