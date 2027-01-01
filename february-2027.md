@@ -1,6 +1,6 @@
 # Crypto delistings in February 2027
 
-As of Jan 1, 2027, 07:16 UTC, 1 exchange has announced removals of 2 coins that take effect in February 2027, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
+As of Jan 1, 2027, 20:04 UTC, 1 exchange has announced removals of 2 coins that take effect in February 2027, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
