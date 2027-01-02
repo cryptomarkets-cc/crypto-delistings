@@ -1,6 +1,6 @@
 # Crypto delistings in January 2027
 
-As of Jan 1, 2027, 20:04 UTC, 16 exchanges have announced removals of 148 coins that take effect in January 2027, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
+As of Jan 2, 2027, 06:47 UTC, 16 exchanges have announced removals of 148 coins that take effect in January 2027, soonest first. A line can remove one pair, margin or futures market while the coin stays on the exchange's other markets. From notices published since Nov 25, 2026.
 
 | Trading ends | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ As of Jan 1, 2027, 20:04 UTC, 16 exchanges have announced removals of 148 coins 
 | Jan 2, 2027 | MEXC | TAG, ARCS | spot | [MEXC ST Warning (TAG, ARCS): Spot Delisting Expected on 2027-01-02](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-28-tag-2-2027-01-02) | [details](https://cryptomarkets.cc/listings/a/mexc-20261228-9fa45bb88a) |
 | Jan 2, 2027 | MEXC | RUJI | spot | [MEXC ST Warning (RUJI): Spot Delisting Expected on 2027-01-02](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-14-ruji-1-2027-01-02) | [details](https://cryptomarkets.cc/listings/a/mexc-20261214-63d3761e1c) |
 | Jan 2, 2027, 06:00 UTC | BingX | BROK, CLAWDE, TWO, AGENC and 1 more | futures | [BingX Delists BROKUSDT, CLAWDEUSDT, 奶蛙USDT, TWOUSDT and AGENCUSDT for Perpetual Futures](https://bingx.com/en-us/support/articles/18956933792015) | [details](https://cryptomarkets.cc/listings/a/bingx-20261231-8deda53c5a) |
+| Jan 2, 2027, 07:00 UTC | BingX | THE | futures | [BingX Delists THEUSDT for Standard Futures](https://bingx.com/en-us/support/articles/18971691765903) | [details](https://cryptomarkets.cc/listings/a/bingx-20270102-cc14773f27) |
 | Jan 2, 2027, 07:00 UTC | MEXC | TAKE, BROK, AIA, STAR, TWO, CLAWDE, AGENC, HODL, PINO and 1 more | futures | [Delisting of TAKE, BROK, AIA, STAR, TWO, CLAWDE, AGENC, HODL, PINO and 奶蛙 USDT-M Perpetual Futures Pairs \[Jan 2, 2027, 07:00 (UTC)\]](https://www.mexc.com/announcements/article/delisting-of-take-brok-aia-star-two-clawde-agenc-hodl-pino-and-%E5%A5%B6%E8%9B%99-usdt-m-perpetual-futures-pairs-jan-2-2027-07-17827791540626) | [details](https://cryptomarkets.cc/listings/a/mexc-20261230-7e858160a7) |
 | Jan 3, 2027, 07:00 UTC | MEXC | VTHO, AIOT, TRADOOR, SI, PLAY | futures | [Delisting of VTHO, AIOT, TRADOOR, SI and PLAY USDT-M Perpetual Futures Pairs \[Jan 3, 2027, 07:00 (UTC)\]](https://www.mexc.com/announcements/article/delisting-of-vtho-aiot-tradoor-si-and-play-usdt-m-perpetual-futures-pairs-jan-3-2027-07-17827791540625) | [details](https://cryptomarkets.cc/listings/a/mexc-20261230-1d68dc36ed) |
 | Jan 4, 2027 | Bitrue | PNUT, IKA, HEI | not stated | [Delisting of Multiple Assets from Bitrue - January 4, 2027](https://support.bitrue.com/hc/en-001/articles/65947017286425) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261230-90b8fe851d) |
